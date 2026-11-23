@@ -5,25 +5,25 @@ Using 6 stores:
         km  spar      87064   H. Macanovica 29
         km  plodine   045     Ulica Vice Vukova 2
         km  lidl      210     Zadarska Ulica 79
-Downloading archive 2026-11-16 (148 MB) ...
+Downloading archive 2026-11-23 (239 MB) ...
 {
-  "archive_date": "2026-11-16",
+  "archive_date": "2026-11-23",
   "chain_archive_date": {
-    "konzum": "2026-11-16",
-    "lidl": "2026-11-16",
-    "spar": "2026-11-16",
-    "kaufland": "2026-11-16",
-    "plodine": "2026-11-16"
+    "konzum": "2026-11-23",
+    "lidl": "2026-11-23",
+    "spar": "2026-11-23",
+    "kaufland": "2026-11-23",
+    "plodine": "2026-11-23"
   },
-  "generated": "2026-11-16",
+  "generated": "2026-11-23",
   "stores": 6,
-  "rows": 107495,
+  "rows": 136665,
   "rows_by_chain": {
-    "konzum": 23104,
-    "lidl": 14217,
-    "spar": 6651,
-    "kaufland": 14496,
-    "plodine": 49027
+    "konzum": 42768,
+    "lidl": 18757,
+    "spar": 6721,
+    "kaufland": 19336,
+    "plodine": 49083
   },
   "staples_matched": 48,
   "staples_total": 48

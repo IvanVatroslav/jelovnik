@@ -1,21 +1,21 @@
 {
-  "archive_date": "2026-11-23",
+  "archive_date": "2026-11-30",
   "chain_archive_date": {
-    "konzum": "2026-11-23",
-    "lidl": "2026-11-23",
-    "spar": "2026-11-23",
-    "kaufland": "2026-11-23",
-    "plodine": "2026-11-23"
+    "konzum": "2026-11-30",
+    "lidl": "2026-11-30",
+    "spar": "2026-11-30",
+    "kaufland": "2026-11-30",
+    "plodine": "2026-11-30"
   },
-  "generated": "2026-11-23",
+  "generated": "2026-11-30",
   "stores": 6,
-  "rows": 136665,
+  "rows": 137315,
   "rows_by_chain": {
-    "konzum": 42768,
-    "lidl": 18757,
-    "spar": 6721,
-    "kaufland": 19336,
-    "plodine": 49083
+    "konzum": 42888,
+    "lidl": 18988,
+    "spar": 6792,
+    "kaufland": 19448,
+    "plodine": 49199
   },
   "staples_matched": 48,
   "staples_total": 48
